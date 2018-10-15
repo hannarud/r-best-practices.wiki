@@ -16,7 +16,7 @@ Run in Terminal: `sudo R CMD javareconf`
 
 Execute: `sudo apt-get install r-cran-rjava`
 
-Then: `sudo apt-get install libgdal1-dev libproj-dev`
+Then: `sudo apt-get install libgdal-dev libproj-dev`
 
 ## Install package in RStudio
 Run in RStudio:
